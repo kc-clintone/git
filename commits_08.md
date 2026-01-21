@@ -72,7 +72,7 @@ Visualizes the complete commit history and branch structure.
 git log --oneline --graph --all --decorate
 ```
 #### Here is a sample output from my working directory before merging:
-
+```bash
 * c4d3b2 (HEAD -> greet) Update Makefile comment
 * b3a2f1 Update hello.sh to use Greeter
 * a2b1c0 Add greeter.sh
@@ -80,6 +80,4 @@ git log --oneline --graph --all --decorate
 | * 8d7c6b Move hello.sh into lib/
 |/
 * 7c6b5a Initial commit
-
-
-
+```
